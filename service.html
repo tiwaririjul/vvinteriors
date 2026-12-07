@@ -53,46 +53,32 @@
       // Performance
       'transport_type': 'beacon'
     });
-
-    // Enhanced page view event with custom data
-    gtag('event', 'page_view', {
-      'page_title': document.title,
-      'page_location': window.location.href,
-      'page_path': window.location.pathname,
-      'page_type': getPageType(),
-      'page_category': getPageCategory(),
-      'engagement_time_msec': 0
-    });
   </script>
 
   <meta charset="utf-8" />
-  <title>Our Services - VV Interiors | VV Infra | vvinteriorsandinfraprojects | Interior Design, Construction & Plywood
-    Furniture | Bhayander Mumbai | 15+ Years Experience</title>
+  <title>Interior Design Services in Mumbai | VV Interiors</title>
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <meta
-    content="interior design services mumbai, construction company mumbai, plywood furniture services bhayander, home interior design, office interior design, custom furniture mumbai, modular kitchen design, electrical work mumbai, civil work mumbai, renovation mumbai, construction mumbai, bedroom design, living room design, commercial interior design, residential interior design, 15 years experience interior designer, kitchen renovation, bathroom design, gym interior design, godown interior design, vvinteriorsandinfraprojects, VV Interiors services, VV Infra services, V.V Interiors Mumbai"
-    name="keywords" />
-  <meta
-    content="VV Interiors (also known as VV Infra or VV Interiors) services - Mumbai's leading interior design, construction & plywood furniture company in Bhayander with 15+ years experience. Complete interior design, construction, electrical work, civil work, renovation services for homes, offices, gyms. Expert plywood furniture services including custom beds, sofas, tables, chairs & wooden furniture. Serving all over Mumbai."
-    name="description" />
+  <meta content="VV Interiors, V.V interiors and Infra Projects, interior design, plywood furniture, modular kitchen, Bhayander, Mira Road, Mumbai" name="keywords" />
+  <meta content="Modular kitchens, bedrooms, offices, renovations, and custom plywood beds, sofas, and storage for Mumbai homes, coordinated from the Bhayander studio." name="description" />
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://vv-interiors.in/service" />
 
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title"
-    content="Our Services - VV Interiors | VV Infra | vvinteriorsandinfraprojects | Interior Design Mumbai" />
+  <meta property="og:title" content="Interior Design Services in Mumbai | VV Interiors" />
   <meta property="og:description"
-    content="Mumbai's leading interior design, construction & plywood furniture company with 15+ years experience. Complete interior design, construction, electrical work, civil work, renovation services." />
+    content="Modular kitchens, bedrooms, offices, renovations, and custom plywood beds, sofas, and storage for Mumbai homes, coordinated from the Bhayander studio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vv-interiors.in/service" />
-  <meta property="og:image" content="https://vv-interiors.in/img/vvinterior/logo-final.png" />
+  <meta property="og:image" content="https://vv-interiors.in/img/vvinterior/vv1.webp" />
   <meta property="og:site_name" content="VV Interiors" />
 
   <!-- Favicon -->
   <link href="img/interior.png" rel="icon" />
 
   <!-- Google Web Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Oswald:wght@400;500;600&display=swap"
     rel="stylesheet" />
 
@@ -104,10 +90,10 @@
 
   <!-- Libraries Stylesheet -->
   <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
 
   <!-- Customized Bootstrap Stylesheet -->
   <link href="css/style.css" rel="stylesheet" />
+  <link href="css/seo-fixes.css" rel="stylesheet" />
 
   <style>
     /* Navbar Logo Styling - Responsive */
@@ -152,88 +138,193 @@
 
   <!-- Structured Data for Services SEO -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "name": "VV Interiors Services",
+      "@type": "WebSite",
+      "@id": "https://vv-interiors.in/#website",
+      "url": "https://vv-interiors.in/",
+      "name": "VV Interiors",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://vv-interiors.in/#business"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://vv-interiors.in/#business",
+      "name": "VV Interiors",
       "alternateName": [
-        "VV Interiors Services",
-        "VV Infra Services",
-        "V.V Interiors Services"
+        "VV Infra",
+        "V.V Interiors",
+        "vvinteriorsandinfraprojects",
+        "V.V interiors and Infra Projects",
+        "V.V Interiors and Infra Projects",
+        "VV Interiors and Infra Projects"
       ],
-      "description": "Mumbai's leading interior design, construction & plywood furniture services in Bhayander with 15+ years experience. Complete interior design, construction, electrical work, civil work, renovation services for homes, offices, gyms. Expert plywood furniture services including custom beds, sofas, tables, chairs & wooden furniture.",
-      "provider": {
-        "@type": "Organization",
-        "name": "VV Interiors",
-        "alternateName": [
-          "VV Interiors",
-          "VV Infra",
-          "V.V Interiors",
-          "VV Interiors Mumbai",
-          "VV Infra Projects"
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "TEMPLE, Shop No: 6, Paras Plaza, CHS, Golden Nest, Near Saibaba Galli",
-          "addressLocality": "Bhayander(E)",
-          "addressRegion": "Maharashtra",
-          "postalCode": "401105",
-          "addressCountry": "IN"
-        },
-        "telephone": "+91-7977422729",
-        "email": "tiwaririjul13@gmail.com"
+      "description": "VV Interiors, also known as V.V interiors and Infra Projects, is an interior design and custom plywood furniture studio at Shop 6, Paras Plaza, Golden Nest Phase 3, Mira Road East, Bhayander. Home and office interiors, modular kitchens, and made-to-order plywood furniture for Mumbai suburbs.",
+      "url": "https://vv-interiors.in/",
+      "telephone": "+91-7977422729",
+      "email": "tiwaririjul13@gmail.com",
+      "image": [
+        "https://vv-interiors.in/img/vvinterior/logo-final.png",
+        "https://vv-interiors.in/img/vvinterior/vv1.webp"
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://vv-interiors.in/img/vvinterior/logo-final.png"
       },
-      "areaServed": "Mumbai, Maharashtra, India",
-      "serviceType": [
-        "Interior Design Services",
-        "Construction",
-        "Plywood Furniture Manufacturing",
-        "Electrical Work",
-        "Civil Work",
-        "Renovation",
-        "Custom Furniture Design",
-        "Modular Kitchen Design",
-        "Home Renovation",
-        "Office Interior Design",
-        "Commercial Interior Design",
-        "Residential Interior Design"
-      ],
-      "offers": [
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No: 6, Paras Plaza, Golden Nest Phase 3, Queens Park, Near Saibaba Galli, Mira Road East",
+        "addressLocality": "Mira Bhayandar",
+        "addressRegion": "Maharashtra",
+        "postalCode": "401105",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.294136,
+        "longitude": 72.860398
+      },
+      "openingHoursSpecification": [
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Residential Interior Design",
-            "description": "Complete interior design for homes, flats, and bungalows across Mumbai"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Commercial Interior Design",
-            "description": "Professional office, gym, godown, and commercial space interior design"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Custom Plywood Furniture",
-            "description": "Handcrafted beds, sofas, wardrobes, and all wooden furniture"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Modular Kitchen Design",
-            "description": "Modern kitchen design and renovation services"
-          }
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "23:00"
         }
-      ]
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Bhayander"
+        },
+        {
+          "@type": "City",
+          "name": "Mira Road"
+        },
+        {
+          "@type": "City",
+          "name": "Andheri"
+        },
+        {
+          "@type": "City",
+          "name": "Bandra"
+        },
+        {
+          "@type": "City",
+          "name": "Borivali"
+        },
+        {
+          "@type": "City",
+          "name": "Malad"
+        },
+        {
+          "@type": "City",
+          "name": "Navi Mumbai"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/vvinteriorsandinfraprojects/",
+        "https://www.google.com/maps?cid=6181309065603835304"
+      ],
+      "hasMap": "https://www.google.com/maps?cid=6181309065603835304",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-7977422729",
+        "email": "tiwaririjul13@gmail.com",
+        "contactType": "customer service",
+        "areaServed": "IN"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Interior design and plywood furniture",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Home Interior Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Office Interior Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Modular Kitchen Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Plywood Furniture"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Renovation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vv-interiors.in/service#webpage",
+      "url": "https://vv-interiors.in/service",
+      "name": "Interior Design Services in Mumbai | VV Interiors",
+      "description": "Modular kitchens, bedrooms, offices, renovations, and custom plywood beds, sofas, and storage for Mumbai homes, coordinated from the Bhayander studio.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://vv-interiors.in/#website"
+      },
+      "about": {
+        "@id": "https://vv-interiors.in/#business"
+      },
+      "mainEntity": {
+        "@id": "https://vv-interiors.in/service#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://vv-interiors.in/service#service",
+      "name": "Interior design and plywood furniture services",
+      "provider": {
+        "@id": "https://vv-interiors.in/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Mumbai"
+      },
+      "url": "https://vv-interiors.in/service"
     }
-    </script>
+  ]
+}
+  </script>
 </head>
 
 <body>
@@ -272,9 +363,9 @@
     <div class="container position-relative" style="z-index: 9">
       <nav class="navbar navbar-expand-lg bg-secondary navbar-dark py-3 py-lg-0 pl-3 pl-lg-5">
         <a href="/" class="navbar-brand">
-          <img src="img/vvinterior/logo-final.png" alt="VV Interiors - Interior Designer Mumbai" class="navbar-logo">
+          <img src="img/vvinterior/logo-final.png" alt="VV Interiors, also V.V interiors and Infra Projects, interior designer Mumbai" class="navbar-logo" width="358" height="233">
         </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Open menu">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse justify-content-between px-3" id="navbarCollapse">
@@ -309,29 +400,29 @@
       <div class="row">
         <div class="col-lg-4 text-left mb-3 mb-lg-0">
           <div class="d-inline-flex text-left">
-            <h1 class="flaticon-office font-weight-normal text-primary m-0 mr-3"></h1>
+            <span class="flaticon-office font-weight-normal text-primary m-0 mr-3" aria-hidden="true"></span>
             <div class="d-flex flex-column">
               <h5>Our Office</h5>
-              <p class="m-0">Golden Nest, Bhayander(E)</p>
+              <p class="m-0">Shop 6, Paras Plaza, Golden Nest Phase 3, Mira Road East, Bhayander 401105</p>
               <small class="text-muted">Serving All Over Mumbai</small>
             </div>
           </div>
         </div>
         <div class="col-lg-4 text-left text-lg-center mb-3 mb-lg-0">
           <div class="d-inline-flex text-left">
-            <h1 class="flaticon-email font-weight-normal text-primary m-0 mr-3"></h1>
+            <span class="flaticon-email font-weight-normal text-primary m-0 mr-3" aria-hidden="true"></span>
             <div class="d-flex flex-column">
               <h5>Email Us</h5>
-              <p class="m-0">tiwaririjul13@gmail.com</p>
+              <p class="m-0"><a href="mailto:tiwaririjul13@gmail.com">tiwaririjul13@gmail.com</a></p>
             </div>
           </div>
         </div>
         <div class="col-lg-4 text-left text-lg-right mb-3 mb-lg-0">
           <div class="d-inline-flex text-left">
-            <h1 class="flaticon-telephone font-weight-normal text-primary m-0 mr-3"></h1>
+            <span class="flaticon-telephone font-weight-normal text-primary m-0 mr-3" aria-hidden="true"></span>
             <div class="d-flex flex-column">
               <h5>Call Us</h5>
-              <p class="m-0">+91 7977422729</p>
+              <p class="m-0"><a href="tel:+917977422729">+91 7977422729</a></p>
             </div>
           </div>
         </div>
@@ -384,7 +475,7 @@
                   margin-bottom: 20px;
                 "></i>
             <h4 style="font-size: 60px; margin-bottom: 20px">15+</h4>
-            <h1 style="margin: 0; font-size: 28px">Years Experience</h1>
+            <h2 style="margin: 0; font-size: 28px">Years Experience</h2>
             <p style="margin: 10px 0 0 0; font-size: 16px; opacity: 0.9">Trusted by 500+ Clients</p>
           </div>
         </div>
@@ -399,14 +490,21 @@
             Learn About Us
           </h6>
           <h1 style="margin-bottom: 30px">
-            Mumbai's #1 Interior Design, Construction & Plywood Furniture Services | 15+ Years Excellence
+            Interior design, kitchens, and plywood furniture services
           </h1>
           <p style="font-size: 1.05rem; line-height: 1.7;">
-            <strong>VV Interiors</strong> is Mumbai's trusted interior design, construction, and plywood
-            furniture company with <strong>15+ years of experience</strong> and <strong>500+ successful
-              projects</strong>. Based in Bhayander(E), we serve all Mumbai areas - transforming homes, offices, gyms,
-            kitchens, and every space with complete interior design, construction, electrical work, civil work,
-            renovation, and custom plywood furniture under one roof.
+            <strong>VV Interiors</strong> offers interior design, construction coordination, and plywood furniture from
+            Shop 6, Paras Plaza, Golden Nest, Mira Road East. The studio has 15+ years of experience and 500+ projects.
+            Scopes include homes, offices, gyms, kitchens, electrical work, civil work, renovation, and made-to-order
+            furniture.
+          </p>
+          <p style="font-size: 1.05rem; line-height: 1.7;">
+            A service starts with a site visit or a studio visit at Shop 6, Paras Plaza. The team measures rooms, notes
+            society work hours, and lists kitchens, wardrobes, civil patches, and electrical points. Drawings and an
+            itemised quotation follow. Package prices are not published. Kitchen process and board questions are on the
+            <a href="/modular-kitchen-mumbai">kitchen page</a>. Beds, wardrobes, and storage are on the
+            <a href="/plywood-furniture-mumbai">furniture page</a>. Photographed work is on the
+            <a href="/project">project page</a>.
           </p>
 
           <!-- Icons List -->
@@ -471,14 +569,12 @@
               ">
             Our Awesome Services
           </h6>
-          <h1 style="margin-bottom: 30px">
-            Complete Interior Design, Construction & Plywood Furniture Services | All Over Mumbai
-          </h1>
+          <h2 style="margin-bottom: 30px">
+            Complete interior design, construction, and plywood furniture services
+          </h2>
           <p style="font-size: 1.05rem; line-height: 1.7;">
-            With <strong>15+ years of experience</strong>, VV Interiors offers complete interior design,
-            construction, electrical work, civil work, renovation, and plywood furniture solutions across Mumbai. We
-            serve residential, commercial, and specialized projects with innovative designs, quality construction, and
-            premium craftsmanship.
+            Each service below is quoted after a site visit. Kitchen and furniture pages explain materials and quote
+            drivers. Package prices are not published on this page.
           </p>
           <a href="/contact" style="
                 display: inline-block;
@@ -596,11 +692,7 @@
             15+ Years Of Expertise In Interior Design, Construction & Plywood Furniture Manufacturing
           </h2>
           <p class="mb-4" style="font-size: 1.05rem; line-height: 1.7;">
-            With <strong>15+ years of proven expertise</strong> and <strong>500+ successful projects</strong>,
-            VV Interiors delivers complete interior design, construction, electrical work, civil work,
-            renovation, and custom plywood furniture solutions across Mumbai. From modular kitchens to office spaces, we
-            create stylish, functional designs for homes, offices, gyms, and all spaces in Bhayander, Malad, Borivali,
-            Andheri, Bandra, and beyond.
+            VV Interiors delivers interior design, civil and electrical coordination, renovation, and custom plywood furniture from the Bhayander studio, with site visits across the suburbs listed in the footer.
           </p>
 
           <ul class="list-inline mb-4">
@@ -624,8 +716,7 @@
             </li>
             <li class="mb-3">
               <h5 style="font-size: 1.1rem;">
-                <i class="far fa-check-square text-primary mr-3"></i><strong>Premium Quality</strong> - 100%
-                Satisfaction Guaranteed
+                <i class="far fa-check-square text-primary mr-3"></i><strong>Itemised quotes</strong> - board grade and hardware named after measurement
               </h5>
             </li>
             <li class="mb-3">
@@ -644,7 +735,7 @@
           <div class="d-flex flex-column align-items-center justify-content-center h-100 overflow-hidden">
             <img class="img-fluid h-100 rounded shadow" src="img/vvinterior/vv7.webp"
               alt="Expert Interior Design Services Mumbai - V.V Interiors Modern Living Space | Complete Interior Solutions Bhayander"
-              loading="lazy" />
+              loading="lazy" width="382" height="510">
           </div>
         </div>
       </div>
@@ -659,7 +750,7 @@
       <div class="row">
         <div class="col-md-5">
           <div class="d-flex flex-column align-items-center justify-content-center h-100 overflow-hidden">
-            <img class="h-100" src="img/testimonial.jpg" alt="" />
+            <img loading="lazy" class="h-100" src="img/testimonial.jpg" alt="Client photo used with a testimonial" width="450" height="520">
           </div>
         </div>
         <div class="col-md-7 py-5 pl-md-5">
@@ -674,8 +765,8 @@
                     class="img-fluid rounded-circle"
                     src="img/testimonial-1.jpg"
                     style="width: 60px; height: 60px"
-                    alt=""
-                  /> -->
+                    alt="Client photo used with a testimonial"
+                  width="100" height="100"> -->
                 <div class="ml-3">
                   <h5>Rahul Mehta</h5>
                   <i>Homeowner, Andheri West, Mumbai</i>
@@ -693,8 +784,8 @@
                     class="img-fluid rounded-circle"
                     src="img/testimonial-2.jpg"
                     style="width: 60px; height: 60px"
-                    alt=""
-                  /> -->
+                    alt="Client photo used with a testimonial"
+                  width="100" height="100"> -->
                 <div class="ml-3">
                   <h5>Sneha Agarwal</h5>
                   <i>Business Owner, Bandra West, Mumbai</i>
@@ -713,7 +804,7 @@
                     class="img-fluid rounded-circle"
                     src="img/testimonial-3.jpg"
                     style="width: 60px; height: 60px"
-                    alt=""
+                    alt="Client photo used with a testimonial"
                   /> -->
                 <div class="ml-3">
                   <h5>Puneet Pandey</h5>
@@ -734,7 +825,7 @@
                       class="img-fluid rounded-circle"
                       src="img/testimonial-4.jpg"
                       style="width: 60px; height: 60px"
-                      alt=""
+                      alt="Client photo used with a testimonial"
                     /> -->
                 <div class="ml-3">
                   <h5>Jagdish Patil</h5>
@@ -760,13 +851,13 @@
   <div class="container-fluid bg-dark text-white py-5 px-sm-3 px-md-5">
     <div class="row pt-5">
       <div class="col-lg-3 col-md-6 mb-5">
-        <h4 class="text-primary mb-4">Get In Touch</h4>
-        <p><i class="fa fa-map-marker-alt mr-2"></i>Golden Nest Phase 3, Queens Park, Mira Road East, Mira Bhayandar,
-          Maharashtra 401105</p>
+                <h4 class="text-primary mb-4">Get In Touch</h4>
+        <p class="mb-2"><strong>VV Interiors</strong><br>V.V interiors and Infra Projects</p>
+        <p><i class="fa fa-map-marker-alt mr-2"></i>Shop 6, Paras Plaza, Golden Nest Phase 3, Queens Park, Mira Road East, Mira Bhayandar, Maharashtra 401105</p>
         <p><i class="fa fa-globe mr-2"></i>Serving All Over Mumbai - Andheri, Borivali, Malad, Bandra, Navi Mumbai,
           Thane & More</p>
-        <p><i class="fa fa-phone-alt mr-2"></i>+91 7977422729</p>
-        <p><i class="fa fa-envelope mr-2"></i>tiwaririjul13@gmail.com</p>
+        <p><i class="fa fa-phone-alt mr-2"></i><a class="text-white" href="tel:+917977422729">+91 7977422729</a></p>
+        <p><i class="fa fa-envelope mr-2"></i><a class="text-white" href="mailto:tiwaririjul13@gmail.com">tiwaririjul13@gmail.com</a></p>
         <div class="d-flex justify-content-start mt-4">
           <a class="btn btn-outline-light rounded-circle text-center mr-2 px-0" style="width: 38px; height: 38px"
             href="https://www.facebook.com/share/16JQHtdLaS/" target="_blank" rel="noopener noreferrer"
@@ -789,6 +880,12 @@
       <div class="col-lg-3 col-md-6 mb-5">
         <h4 class="text-primary mb-4">Popular Links</h4>
         <div class="d-flex flex-column justify-content-start">
+          <a class="text-white mb-2" href="/interior-designer-mira-road"><i class="fa fa-angle-right mr-2"></i>Interior
+            Designer in Mira Road</a>
+          <a class="text-white mb-2" href="/modular-kitchen-mumbai"><i class="fa fa-angle-right mr-2"></i>Modular Kitchen
+            Design</a>
+          <a class="text-white mb-2" href="/plywood-furniture-mumbai"><i class="fa fa-angle-right mr-2"></i>Plywood
+            Furniture</a>
           <a class="text-white mb-2" href="/interior-designer-andheri"><i class="fa fa-angle-right mr-2"></i>Interior
             Designer in Andheri</a>
           <a class="text-white mb-2" href="/interior-designer-bandra"><i class="fa fa-angle-right mr-2"></i>Interior
@@ -806,9 +903,8 @@
     </div>
     <div class="container border-top border-secondary pt-5">
       <p class="m-0 text-center text-white">
-        &copy;2025 <a class="text-white font-weight-bold" href="#">VV Interiors | VV Infra |
-          vvinteriorsandinfraprojects</a>.
-        All Rights Reserved. | <i class="fa fa-phone-alt"></i> 8104494899 | Designed by
+        &copy;2026 <a class="text-white font-weight-bold" href="/">VV Interiors | V.V interiors and Infra Projects</a>.
+        All Rights Reserved. | Designed by
         <a class="text-white font-weight-bold" href="#">Rijul Tiwari</a>
       </p>
     </div>
@@ -823,12 +919,8 @@
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
   <script src="lib/easing/easing.min.js"></script>
   <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/isotope/isotope.pkgd.min.js"></script>
-  <script src="lib/lightbox/js/lightbox.min.js"></script>
 
   <!-- Contact Javascript File -->
-  <script src="mail/jqBootstrapValidation.min.js"></script>
-  <script src="mail/contact.js"></script>
 
   <!-- Template Javascript -->
   <script src="js/main.js"></script>

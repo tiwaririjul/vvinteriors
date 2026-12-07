@@ -49,6 +49,7 @@
       .cta-popup a.primary { background:#007bff; color:#fff }
       .cta-popup a.secondary { background:#f1f4f9; color:#0b132a }
       .cta-close { background:transparent; border:none; color:#fff; cursor:pointer; font-size:18px }
+      .cta-fab button:focus { outline: 2px solid #fff; outline-offset: 2px; }
       /* Mobile bottom bar */
       @media (max-width: 575.98px) {
         .cta-bottom-bar { position: fixed; left:0; right:0; bottom:0; background:#ffffff; border-top:1px solid #e6e9ef; display:flex; z-index:2147483646 }
@@ -76,7 +77,7 @@
   }
 
   function buildFab(panel) {
-    const btn = el("button", { title: "Contact Us" }, [el("i", { className: "fas fa-comments" })]);
+    const btn = el("button", { title: "Contact Us", "aria-label": "Open contact options" }, [el("i", { className: "fas fa-comments" })]);
     btn.addEventListener("click", () => panel.classList.toggle("open"));
     return el("div", { className: "cta-fab" }, [btn]);
   }

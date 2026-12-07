@@ -1,0 +1,74 @@
+/* SEO, accessibility, and mobile contact fixes */
+.navbar-toggler {
+  min-width: 48px;
+  min-height: 48px;
+}
+
+.navbar-toggler:focus {
+  outline: 2px solid #dfb163;
+  outline-offset: 2px;
+}
+
+.contact-strip a {
+  color: inherit;
+}
+
+.carousel-caption h1,
+.carousel-caption h2 {
+  font-family: "Oswald", sans-serif;
+}
+
+@media (max-width: 1199.98px) {
+  .carousel-item,
+  .carousel-item img {
+    min-height: 520px;
+    max-height: 620px;
+  }
+
+  .carousel-caption h1.display-3,
+  .carousel-caption h3.display-3 {
+    font-size: 2.15rem;
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 575.98px) {
+  body {
+    padding-bottom: 78px;
+  }
+
+  .whatsapp-float {
+    display: none !important;
+  }
+
+  .cta-fab {
+    bottom: 86px !important;
+    right: 14px !important;
+  }
+
+  .cta-panel,
+  .cta-popup {
+    bottom: 152px !important;
+  }
+
+  .carousel-item,
+  .carousel-item img {
+    min-height: 430px;
+  }
+
+  .carousel-caption {
+    bottom: 22% !important;
+    padding-bottom: 8px;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    top: auto;
+    bottom: 92px;
+    height: 48px;
+  }
+
+  .back-to-top {
+    bottom: 90px;
+  }
+}

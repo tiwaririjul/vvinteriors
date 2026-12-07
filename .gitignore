@@ -1,0 +1,3 @@
+.env
+.env.*
+mail/mail_log.txt
